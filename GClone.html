@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Tab</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0px;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+        .header{
+            border-bottom: 2px solid #f2f2f2;
+            background-color: rgb(249, 251, 253);
+            padding: 10px;
+            
+            
+        }
+        .rightcont{
+           display: flex;
+            justify-content: flex-end;
+            gap:27px;
+            padding: 10px; 
+            align-items: center;   
+                 
+        }
+        a {
+        text-decoration: none; 
+        color:black; 
+        font-size: 15.5px;
+        }
+
+        a:hover{
+            color:blue;
+        }
+        .mainhead{
+           text-align: center;
+           padding: 20px;
+           margin-top: 30px;
+        }
+        
+        .search input{
+            padding: 10px;
+            width: 300px;
+            border: none;
+            outline: none;
+        }
+        .search{
+            box-shadow: 1px 1px 7px rgba(27, 26, 26, 0.2);
+            padding: 7px;
+            padding-left: 20px;
+            padding-right: 60px;
+            border-radius: 100px;
+            
+            display: flex;
+            margin: 50px auto;
+            
+        }
+        .tabs{
+            box-shadow: 1px 1px 7px rgba(27, 26, 26, 0.2);
+            padding: 15px;
+            margin: 0 auto;
+            width: 78vh;
+            border-radius: 12px;
+        }
+        .innercont{
+            box-shadow: 1px 1px 7px rgba(27, 26, 26, 0.2);
+            padding: 15px;
+            margin-top: 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 13px;
+            border-radius: 12px;
+        }
+        .innercont div{
+            gap: 6px;
+            padding: 10px;
+            display: flex;
+            font-size: 13px;
+            font-family:  Helvetica, sans-serif;
+            margin-bottom: 13px;
+       
+            
+        }
+        span{
+            font-size: 14px;
+        }
+        .innercont div img{
+            width: 18px;
+            height: 18px;
+        }
+        @media screen  and (max-width:600px){
+            .search {
+                width: 46vh;
+            }
+            .tabs{
+                width: 44vh;
+            }
+            .mainhead img{
+                width: 270px;
+                height: 87px;
+            }
+        }
+        @media (min-width: 601px) and (max-width: 992px) {
+            .search{
+                width: 70vh;
+            }
+            .tabs{
+                width: 70vh;
+            }
+        }
+         @media screen and (min-width: 993px) {
+            .search{
+                width: 80vh;
+            }
+         }
+        
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div class="header">
+            <img src="view_comfy_alt_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="image" width="17px"/>
+
+        </div>
+        <div class="rightcont">
+            <a href="#">Gmail</a>
+            <a href="#">Images</a>
+            <img src="apps_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">         
+            <img src="google-user-icon-7.jpg" alt="" width="30px" height="30px">
+
+        </div>
+        <div class="mainhead">
+            <img src="Google_2015_logo.svg.webp" alt=""  width="330px" height="106px">
+        </div>
+        <div class="search">
+            <img src="search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+            <input type="text" placeholder="Seach Google or type URL">
+            
+        </div>
+        <div class="tabs">
+            <Span>Continue with these tabs</Span>
+            <div class="innercont">
+                <div>
+                    <img src="search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Semantic Web Page - Google Search
+                </div>
+                <div>
+                    <img src="search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Client and Server Architecture - Google Search
+                </div>
+                <div>
+                    <img src="search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    User Registration - Google Search
+                </div>
+                <div>
+                    <img src="search_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Jogfalls - Google Search
+                </div>
+                <span>See more</span>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
